@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.ulg
+*.bin
+*.csv
+*.csv
+*.joblib
